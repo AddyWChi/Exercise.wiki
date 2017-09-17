@@ -23,5 +23,7 @@ My first thought is to create a method that takes two parameters, width and heig
 
 After getting all these figure out, there is the diamond output.
 
+## Project
+[PrintDiamond](https://github.com/AddyWChi/Exercise/tree/master/ConsoleApp/PrintDiamond) 
 
   

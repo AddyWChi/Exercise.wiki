@@ -6,11 +6,12 @@ If the assumption is the number appears more than 50% of time, I just need to ch
 
 ## C#
         public int? GetNumber(params int[] list)
-[params](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/params).
+[params](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/params) 
 By using the params keyword, you can specify a method parameter that takes a variable number of arguments.
 
         Dictionary<int, int> log = new Dictionary<int, int>();
 [Dictionary Type](https://msdn.microsoft.com/en-us/library/xfhwa508(v=vs.110).aspx)
+The code uses 'ContainsKey(num)' to check if it is a known number that's already tracking.
 
         var num = list.GroupBy(n => n)
                     .OrderByDescending(s => s.Count())

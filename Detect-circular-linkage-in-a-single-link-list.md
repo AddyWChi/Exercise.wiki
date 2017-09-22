@@ -9,6 +9,38 @@ Second thought is to traverse from beginning towards end and if it doesn't end a
 Finally, I google and the classic solution is to use two pointers where one move forward one node at a time, the other one moves two node at a time.  And if the two pointers ever meet at one node, it's a circular link.  Here is a explanation by [Umair](http://umairsaeed.com/blog/2011/06/23/finding-the-start-of-a-loop-in-a-circular-linked-list/).
 
 ## C#
+    public class DetectCircularLinkList
+    {
+        public DetectCircularLinkList()
+        {
+            return;
+        }
+
+        public bool IsCircular(Node<int> node)
+        {
+            if (node == null)
+            {
+                return false;
+            }
+
+            Node<int> slowMove = node;
+            Node<int> fastMove = node;
+            bool isCircular = false;
+            while (slowMove.Next != null && fastMove.Next != null && fastMove.Next.Next != null)
+            {
+                fastMove = fastMove.Next.Next;
+                slowMove = slowMove.Next;
+                if (slowMove == fastMove)
+                {
+                    isCircular = true;
+                    break;
+                }
+            }
+
+            return isCircular;
+        }
+    }
+
     public class Node<T>
     {
         public Node(T obj)

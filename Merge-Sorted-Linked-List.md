@@ -20,7 +20,9 @@ Merge two sorted linked list.
 2. Each variable has precise definition.
 3. Have the test cases (scenarios) written down early.
 4. Refine code in small steps but get it to work first.
-5. Start running test case as early as possible during development, and start with simple test case, this also helps with debugging.  
+5. Start running test case as early as possible during development.
+6. Start with simple test case, simple test case is helpful in debugging.
+7. When testing, try one first and if one works, then try two.
 
 
 ## C#

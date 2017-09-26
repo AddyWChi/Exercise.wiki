@@ -16,6 +16,10 @@ Merge two sorted linked list.
 
 
 ## Thought
+1. Define the flow in English first.
+2. Each variable has precise definition.
+3. Have the test cases (scenarios) written down early.
+4. Refine code in small steps but get it to work first.
 
 
 ## C#
